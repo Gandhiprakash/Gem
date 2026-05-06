@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gem Sparrow Life Science | Drug License Consultancy Tamil Nadu</title>
+<meta name="description" content="Drug License Consultancy in Tamil Nadu. Retail, Wholesale, Manufacturing & Export Drug Licenses. Fast approval. Call +91 96003 48517">
+<meta name="keywords" content="Drug License Consultancy Tamil Nadu, Pharmacy License Tamil Nadu, Export Drug License India, Retail Drug License Apply, Wholesale Drug License Tamil Nadu">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{
+gs:{blue:'#1565C0','blue-dark':'#0D47A1','blue-light':'#42A5F5','blue-50':'#E3F2FD','blue-100':'#BBDEFB','blue-200':'#90CAF9','blue-700':'#1976D2','blue-800':'#1565C0','blue-900':'#0D47A1'},
+gs:{green:'#2E7D32','green-dark':'#1B5E20','green-light':'#66BB6A','green-50':'#E8F5E9','green-100':'#C8E6C9','green-200':'#A5D6A7','green-700':'#388E3C','green-600':'#43A047'},
+},fontFamily:{poppins:['Poppins','sans-serif'],inter:['Inter','sans-serif']}}}}
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;overflow-x:hidden}
+h1,h2,h3,h4,h5,h6{font-family:'Poppins',sans-serif}
+
+::-webkit-scrollbar{width:7px}
+::-webkit-scrollbar-track{background:#f1f5f9}
+::-webkit-scrollbar-thumb{background:linear-gradient(to bottom,#1565C0,#2E7D32);border-radius:4px}
+
+/* === HERO GRADIENT === */
+@keyframes heroGrad{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.hero-bg{background:linear-gradient(-45deg,#0a1628,#0D47A1,#1565C0,#1B5E20,#0D47A1,#0a1628);background-size:400% 400%;animation:heroGrad 18s ease infinite}
+
+/* === PARTICLES === */
+@keyframes floatUp{0%{transform:translateY(100vh) scale(0);opacity:0}10%{opacity:.5}90%{opacity:.4}100%{transform:translateY(-10vh) scale(1);opacity:0}}
+.particle{position:absolute;border-radius:50%;pointer-events:none;animation:floatUp linear infinite}
+
+/* === WAVE === */
+@keyframes waveMove{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.wave-wrap{position:absolute;bottom:-2px;left:0;width:200%;animation:waveMove 14s linear infinite}
+
+/* === SCROLL REVEAL === */
+.reveal{opacity:0;transform:translateY(35px);transition:all .7s cubic-bezier(.16,1,.3,1)}
+.reveal.active{opacity:1;transform:translateY(0)}
+.reveal-left{opacity:0;transform:translateX(-50px);transition:all .7s cubic-bezier(.16,1,.3,1)}
+.reveal-left.active{opacity:1;transform:translateX(0)}
+.reveal-right{opacity:0;transform:translateX(50px);transition:all .7s cubic-bezier(.16,1,.3,1)}
+.reveal-right.active{opacity:1;transform:translateX(0)}
+.reveal-scale{opacity:0;transform:scale(.88);transition:all .7s cubic-bezier(.16,1,.3,1)}
+.reveal-scale.active{opacity:1;transform:scale(1)}
+.st1{transition-delay:.08s}.st2{transition-delay:.16s}.st3{transition-delay:.24s}.st4{transition-delay:.32s}.st5{transition-delay:.4s}.st6{transition-delay:.48s}.st7{transition-delay:.56s}
+
+/* === CARD HOVER === */
+.svc-card{transition:all .35s cubic-bezier(.16,1,.3,1)}
+.svc-card:hover{transform:translateY(-10px);box-shadow:0 20px 50px -12px rgba(21,101,192,.18)}
+
+/* === BUTTONS === */
+.btn-b{position:relative;overflow:hidden;transition:all .25s ease}
+.btn-b::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.2),transparent);transition:left .5s}
+.btn-b:hover::before{left:100%}
+.btn-b:active{transform:scale(.96)}
+
+/* === FORM GLOW === */
+.fi{transition:all .25s ease;border:2px solid #e2e8f0}
+.fi:focus{border-color:#1565C0;box-shadow:0 0 0 3px rgba(21,101,192,.12);outline:none}
+
+/* === TIMELINE === */
+.tl-line{height:0;transition:height 1.2s cubic-bezier(.16,1,.3,1)}
+.tl-line.active{height:100%}
+.tl-step{opacity:0;transform:translateY(18px);transition:all .5s cubic-bezier(.16,1,.3,1)}
+.tl-step.active{opacity:1;transform:translateY(0)}
+
+/* === LOGO SHINE ONCE === */
+@keyframes logoShine{0%{left:-100%}100%{left:200%}}
+.logo-shine-done .logo-shine{animation:logoShine .9s ease-out forwards}
+.logo-shine{position:absolute;top:0;left:-100%;width:50%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);pointer-events:none}
+
+/* === GALLERY === */
+@keyframes galScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.gal-track{animation:galScroll 35s linear infinite}
+.gal-track:hover{animation-play-state:paused}
+
+/* === TESTIMONIAL === */
+.test-track{transition:transform .5s cubic-bezier(.16,1,.3,1)}
+
+/* === FAQ === */
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s cubic-bezier(.16,1,.3,1),padding .3s}
+.faq-a.open{max-height:300px;padding-top:10px;padding-bottom:4px}
+.faq-ico{transition:transform .3s ease}
+.faq-item.open .faq-ico{transform:rotate(45deg)}
+
+/* === DISTRICT CHIP === */
+.dist-chip{transition:all .25s ease}
+.dist-chip:hover{transform:translateY(-2px);box-shadow:0 6px 20px -4px rgba(21,101,192,.14)}
+
+/* === HEADER SCROLL === */
+.hd-scrolled{background:rgba(255,255,255,.97)!important;backdrop-filter:blur(18px)!important;box-shadow:0 2px 24px rgba(0,0,0,.07)!important}
+.hd-scrolled .nv-lk{color:#0D47A1!important}
+.hd-scrolled .nv-lk:hover{color:#2E7D32!important}
+.hd-scrolled .hd-logo-txt{color:#0D47A1!important}
+.hd-scrolled .hd-logo-sub{color:#1565C0!important}
+
+/* === FLOAT BTN === */
+@keyframes plsRing{0%{transform:scale(1);opacity:1}100%{transform:scale(1.5);opacity:0}}
+.fl-btn::before{content:'';position:absolute;inset:0;border-radius:50%;animation:plsRing 2s ease-out infinite}
+
+/* === MOBILE MENU === */
+.mob-menu{transform:translateX(100%);transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.mob-menu.open{transform:translateX(0)}
+
+/* === IMG ZOOM === */
+.img-z{overflow:hidden}
+.img-z img{transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.img-z:hover img{transform:scale(1.06)}
+
+/* === BADGE PULSE === */
+@keyframes bpulse{0%,100%{box-shadow:0 0 0 0 rgba(46,125,50,.35)}50%{box-shadow:0 0 0 10px rgba(46,125,50,0)}}
+.bpulse{animation:bpulse 2s infinite}
+
+/* === RESPONSIVE TYPOGRAPHY === */
+@media(max-width:640px){
+.hero-h1{font-size:1.85rem!important;line-height:1.15!important}
+.hero-h1-sub{font-size:1.2rem!important}
+.hero-p{font-size:.95rem!important}
+.hero-btns .btn-text{font-size:.82rem!important}
+}
+@media(min-width:641px) and (max-width:1023px){
+.hero-h1{font-size:2.6rem!important;line-height:1.2!important}
+.hero-h1-sub{font-size:1.55rem!important}
+}
+@media(min-width:1024px){
+.hero-h1{font-size:3.6rem!important;line-height:1.1!important}
+.hero-h1-sub{font-size:1.9rem!important}
+}
+</style>
+</head>
+<body class="bg-white text-slate-800 font-inter">
+
+<!-- OFFER BANNER -->
+<div id="offerBanner" class="bg-gradient-to-r from-[#0D47A1] via-[#1565C0] to-[#2E7D32] text-white py-2 text-center text-xs sm:text-sm relative z-50">
+<div class="flex items-center justify-center gap-1.5 sm:gap-2 flex-wrap px-4">
+<span class="inline-flex items-center gap-1"><i data-lucide="zap" class="w-3.5 h-3.5 text-yellow-300"></i><strong>Limited Offer:</strong></span>
+<span class="font-semibold">Flat 20% OFF on Drug License Consultation!</span>
+<a href="#leadForm" class="ml-1 sm:ml-2 bg-white text-[#0D47A1] px-3 py-0.5 rounded-full text-[11px] sm:text-xs font-bold hover:bg-yellow-100 transition-colors">Claim Now →</a>
+</div>
+<button onclick="document.getElementById('offerBanner').style.display='none'" class="absolute right-2 top-1/2 -translate-y-1/2 text-white/60 hover:text-white transition-colors p-1"><i data-lucide="x" class="w-3.5 h-3.5"></i></button>
+</div>
+
+<!-- HEADER -->
+<header id="mainHd" class="fixed top-0 left-0 right-0 z-40 transition-all duration-400 bg-transparent">
+<div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16 sm:h-18 lg:h-20">
+<!-- LOGO -->
+<a href="#" class="flex items-center gap-2 sm:gap-3 group" id="logoWrap">
+<div class="relative w-9 h-9 sm:w-11 sm:h-11 rounded-lg sm:rounded-xl flex items-center justify-center overflow-hidden shadow-lg group-hover:shadow-blue-500/25 transition-shadow flex-shrink-0" style="background:linear-gradient(135deg,#1565C0,#2E7D32)">
+<!-- ORIGINAL SVG LOGO: Gem + Sparrow Wing -->
+<svg viewBox="0 0 48 48" fill="none" class="w-6 h-6 sm:w-7 sm:h-7">
+<!-- Gem diamond shape -->
+<path d="M24 4L32 18L24 44L16 18L24 4Z" fill="rgba(255,255,255,0.95)" stroke="rgba(255,255,255,0.3)" stroke-width="0.5"/>
+<!-- Gem facet lines -->
+<path d="M16 18L24 14L32 18" stroke="rgba(21,101,192,0.4)" stroke-width="1"/>
+<path d="M20 11L24 14L28 11" stroke="rgba(255,255,255,0.5)" stroke-width="0.8"/>
+<!-- Sparrow wing curve -->
+<path d="M6 28C10 22 16 20 24 24C20 20 14 20 8 26Z" fill="rgba(255,255,255,0.7)"/>
+<path d="M9 32C14 26 20 24 26 28C22 24 16 24 11 30Z" fill="rgba(255,255,255,0.45)"/>
+<!-- Small sparkle -->
+<circle cx="34" cy="10" r="1.5" fill="rgba(255,255,255,0.8)"/>
+<circle cx="38" cy="14" r="1" fill="rgba(255,255,255,0.5)"/>
+</svg>
+<div class="logo-shine"></div>
+</div>
+<div class="hd-logo-txt text-white transition-colors duration-300 leading-tight">
+<span class="font-poppins font-bold text-sm sm:text-base lg:text-lg block">Gem Sparrow</span>
+<span class="hd-logo-sub text-[10px] sm:text-xs opacity-80 block">Life Science</span>
+</div>
+</a>
+
+<!-- DESKTOP NAV -->
+<nav class="hidden lg:flex items-center gap-7">
+<a href="#services" class="nv-lk text-white/90 hover:text-white text-sm font-medium transition-colors">Services</a>
+<a href="#process" class="nv-lk text-white/90 hover:text-white text-sm font-medium transition-colors">Process</a>
+<a href="#districts" class="nv-lk text-white/90 hover:text-white text-sm font-medium transition-colors">Coverage</a>
+<a href="#about" class="nv-lk text-white/90 hover:text-white text-sm font-medium transition-colors">About</a>
+<a href="#faq" class="nv-lk text-white/90 hover:text-white text-sm font-medium transition-colors">FAQ</a>
+<a href="#contact" class="nv-lk text-white/90 hover:text-white text-sm font-medium transition-colors">Contact</a>
+</nav>
+
+<!-- CTA + MOBILE -->
+<div class="flex items-center gap-2 sm:gap-3">
+<a href="#leadForm" class="hidden sm:inline-flex btn-b bg-[#2E7D32] hover:bg-[#1B5E20] text-white px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-semibold shadow-lg shadow-green-900/20 items-center gap-1.5">
+<i data-lucide="file-text" class="w-3.5 h-3.5 sm:w-4 sm:h-4"></i><span>Apply Now</span>
+</a>
+<button id="mobBtn" class="lg:hidden text-white p-1.5" onclick="toggleMob()">
+<i data-lucide="menu" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+</button>
+</div>
+</div>
+</div>
+</header>
+
+<!-- MOBILE MENU -->
+<div id="mobMenu" class="mob-menu fixed inset-0 z-50 bg-white">
+<div class="flex items-center justify-between px-4 h-16 border-b border-slate-100">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg flex items-center justify-center" style="background:linear-gradient(135deg,#1565C0,#2E7D32)">
+<svg viewBox="0 0 48 48" fill="none" class="w-5 h-5"><path d="M24 4L32 18L24 44L16 18L24 4Z" fill="rgba(255,255,255,0.95)"/><path d="M6 28C10 22 16 20 24 24C20 20 14 20 8 26Z" fill="rgba(255,255,255,0.7)"/></svg>
+</div>
+<span class="font-poppins font-bold text-[#0D47A1]">Gem Sparrow</span>
+</div>
+<button onclick="toggleMob()" class="p-2"><i data-lucide="x" class="w-5 h-5 text-slate-700"></i></button>
+</div>
+<nav class="flex flex-col px-4 py-6 gap-0.5">
+<a href="#services" onclick="toggleMob()" class="py-3 px-4 text-base font-medium text-slate-700 hover:bg-[#E3F2FD] hover:text-[#0D47A1] rounded-xl transition-colors">Services</a>
+<a href="#process" onclick="toggleMob()" class="py-3 px-4 text-base font-medium text-slate-700 hover:bg-[#E3F2FD] hover:text-[#0D47A1] rounded-xl transition-colors">Process</a>
+<a href="#districts" onclick="toggleMob()" class="py-3 px-4 text-base font-medium text-slate-700 hover:bg-[#E3F2FD] hover:text-[#0D47A1] rounded-xl transition-colors">District Coverage</a>
+<a href="#about" onclick="toggleMob()" class="py-3 px-4 text-base font-medium text-slate-700 hover:bg-[#E3F2FD] hover:text-[#0D47A1] rounded-xl transition-colors">About Us</a>
+<a href="#faq" onclick="toggleMob()" class="py-3 px-4 text-base font-medium text-slate-700 hover:bg-[#E3F2FD] hover:text-[#0D47A1] rounded-xl transition-colors">FAQ</a>
+<a href="#contact" onclick="toggleMob()" class="py-3 px-4 text-base font-medium text-slate-700 hover:bg-[#E3F2FD] hover:text-[#0D47A1] rounded-xl transition-colors">Contact Us</a>
+<div class="mt-4 pt-4 border-t border-slate-100 flex flex-col gap-2.5">
+<a href="#leadForm" onclick="toggleMob()" class="btn-b bg-[#2E7D32] text-white text-center py-3 rounded-full font-semibold text-sm">Apply Now</a>
+<a href="tel:+919600348517" class="btn-b bg-[#1565C0] text-white text-center py-3 rounded-full font-semibold text-sm">Call: +91 96003 48517</a>
+</div>
+</nav>
+</div>
+
+<!-- ========== HERO ========== -->
+<section class="hero-bg relative min-h-screen flex items-center justify-center overflow-hidden">
+<div id="particles" class="absolute inset-0 pointer-events-none"></div>
+<div class="absolute inset-0 bg-gradient-to-b from-black/25 via-transparent to-black/15"></div>
+<div class="absolute top-16 right-8 w-60 h-60 sm:w-72 sm:h-72 bg-[#1565C0]/10 rounded-full blur-3xl"></div>
+<div class="absolute bottom-16 left-8 w-72 h-72 sm:w-96 sm:h-96 bg-[#2E7D32]/10 rounded-full blur-3xl"></div>
+
+<div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center pt-24 sm:pt-28 pb-16 sm:pb-20">
+<div class="inline-flex items-center gap-2 text-white/90 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm mb-6 sm:mb-8 reveal" style="background:rgba(255,255,255,.08);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.12)">
+<span class="w-2 h-2 bg-[#66BB6A] rounded-full animate-pulse"></span>
+Trusted by 100+ Clients Across Tamil Nadu
+</div>
+
+<h1 class="hero-h1 font-poppins font-bold text-white leading-tight mb-4 sm:mb-6 reveal st1">
+Get Your Drug License<br>in Tamil Nadu –<br>
+<span style="background:linear-gradient(90deg,#66BB6A,#42A5F5);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Fast & Hassle-Free</span>
+</h1>
+
+<p class="hero-p text-sm sm:text-base lg:text-lg text-white/75 max-w-2xl mx-auto mb-8 sm:mb-10 reveal st2 leading-relaxed">
+Complete consultancy for <strong class="text-white">retail, wholesale, manufacturing & export</strong> drug licenses with expert legal support.
+</p>
+
+<div class="hero-btns flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mb-10 sm:mb-14 reveal st3">
+<a href="#leadForm" class="btn-b bg-[#2E7D32] hover:bg-[#1B5E20] text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold shadow-xl shadow-green-900/25 flex items-center gap-2 w-full sm:w-auto justify-center">
+<i data-lucide="file-text" class="w-4 h-4 sm:w-5 sm:h-5"></i><span class="btn-text">Apply Now</span>
+</a>
+<a href="#eligibility" class="btn-b text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold flex items-center gap-2 w-full sm:w-auto justify-center" style="background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(8px)">
+<i data-lucide="check-circle" class="w-4 h-4 sm:w-5 sm:h-5"></i><span class="btn-text">Free Consultation</span>
+</a>
+<a href="tel:+919600348517" class="btn-b bg-[#1565C0]/80 hover:bg-[#1565C0] text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold flex items-center gap-2 w-full sm:w-auto justify-center">
+<i data-lucide="phone" class="w-4 h-4 sm:w-5 sm:h-5"></i><span class="btn-text">Call Now</span>
+</a>
+</div>
+
+<div class="flex flex-wrap items-center justify-center gap-4 sm:gap-6 text-white/55 text-xs sm:text-sm reveal st4">
+<div class="flex items-center gap-1.5"><i data-lucide="shield-check" class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#66BB6A]"></i>100% Legal</div>
+<div class="flex items-center gap-1.5"><i data-lucide="clock" class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#66BB6A]"></i>Fast Processing</div>
+<div class="flex items-center gap-1.5"><i data-lucide="users" class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#66BB6A]"></i>Expert Team</div>
+<div class="flex items-center gap-1.5"><i data-lucide="indian-rupee" class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#66BB6A]"></i>Affordable</div>
+</div>
+</div>
+
+<div class="wave-wrap absolute bottom-0 left-0">
+<svg viewBox="0 0 1440 100" fill="none" class="w-[720px] h-auto"><path d="M0 50L48 46C96 42 192 34 288 38C384 42 480 58 576 62C672 66 768 58 864 50C960 42 1056 34 1152 36C1248 38 1344 50 1392 56L1440 62V100H0V50Z" fill="white"/></svg>
+<svg viewBox="0 0 1440 100" fill="none" class="w-[720px] h-auto"><path d="M0 50L48 46C96 42 192 34 288 38C384 42 480 58 576 62C672 66 768 58 864 50C960 42 1056 34 1152 36C1248 38 1344 50 1392 56L1440 62V100H0V50Z" fill="white"/></svg>
+</div>
+</section>
+
+<!-- ========== SERVICES ========== -->
+<section id="services" class="py-16 sm:py-20 lg:py-24 bg-white relative">
+<div class="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#BBDEFB] to-transparent"></div>
+<div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+<div class="text-center mb-10 sm:mb-14 lg:mb-16">
+<span class="reveal inline-block text-[#1565C0] font-semibold text-xs sm:text-sm tracking-wider uppercase mb-2 sm:mb-3">Our Services</span>
+<h2 class="reveal st1 font-poppins text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold text-slate-900 mb-3 sm:mb-4">Comprehensive Drug License<br><span class="text-[#1565C0]">Consultancy Services</span></h2>
+<p class="reveal st2 text-slate-500 max-w-2xl mx-auto text-sm sm:text-base lg:text-lg">From application to approval, we handle every step of your drug licensing journey.</p>
+</div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-5 lg:gap-6">
+<div class="svc-card bg-white rounded-xl sm:rounded-2xl p-5 sm:p-6 lg:p-7 border border-slate-100 hover:border-[#BBDEFB] reveal st1 group">
+<div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-[#E3F2FD] flex items-center justify-center mb-4 sm:mb-5 group-hover:bg-[#BBDEFB] group-hover:scale-110 transition-all duration-300"><i data-lucide="store" class="w-6 h-6 sm:w-7 sm:h-7 text-[#1565C0]"></i></div>
+<h3 class="font-poppins font-semibold text-base sm:text-lg text-slate-900 mb-1.5 sm:mb-2">Retail Drug License</h3>
+<p class="text-slate-500 text-xs sm:text-sm leading-relaxed">License for pharmacy shops and medical stores to sell drugs to consumers.</p>
+</div>
+
+<div class="svc-card bg-white rounded-xl sm:rounded-2xl p-5 sm:p-6 lg:p-7 border border-slate-100 hover:border-[#C8E6C9] reveal st2 group">
+<div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-[#E8F5E9] flex items-center justify-center mb-4 sm:mb-5 group-hover:bg-[#C8E6C9] group-hover:scale-110 transition-all duration-300"><i data-lucide="warehouse" class="w-6 h-6 sm:w-7 sm:h-7 text-[#2E7D32]"></i></div>
+<h3 class="font-poppins font-semibold text-base sm:text-lg text-slate-900 mb-1.5 sm:mb-2">Wholesale Drug License</h3>
+<p class="text-slate-500 text-xs sm:text-sm leading-relaxed">For distributors and wholesalers to supply pharmaceutical products in bulk.</p>
+</div>
+
+<div class="svc-card bg-white rounded-xl sm:rounded-2xl p-5 sm:p-6 lg:p-7 border border-slate-100 hover:border-[#BBDEFB] reveal st3 group">
+<div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-[#E3F2FD] flex items-center justify-center mb-4 sm:mb-5 group-hover:bg-[#BBDEFB] group-hover:scale-110 transition-all duration-300"><i data-lucide="factory" class="w-6 h-6 sm:w-7 sm:h-7 text-[#1976D2]"></i></div>
+<h3 class="font-poppins font-semibold text-base sm:text-lg text-slate-900 mb-1.5 sm:mb-2">Manufacturing License</h3>
+<p class="text-slate-500 text-xs sm:text-sm leading-relaxed">Setup and license pharmaceutical manufacturing units in Tamil Nadu.</p>
+</div>
+
+<div class="svc-card bg-white rounded-xl sm:rounded-2xl p-5 sm:p-6 lg:p-7 border border-slate-100 hover:border-[#C8E6C9] reveal st4 group">
+<div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-[#E8F5E9] flex items-center justify-center mb-4 sm:mb-5 group-hover:bg-[#C8E6C9] group-hover:scale-110 transition-all duration-300"><i data-lucide="repeat" class="w-6 h-6 sm:w-7 sm:h-7 text-[#388E3C]"></i></div>
+<h3 class="font-poppins font-semibold text-base sm:text-lg text-slate-900 mb-1.5 sm:mb-2">Loan License</h3>
+<p class="text-slate-500 text-xs sm:text-sm leading-relaxed">Manufacture drugs on behalf of another licensed manufacturer under loan license.</p>
+</div>
+
+<div class="svc-card bg-white rounded-xl sm:rounded-2xl p-5 sm:p-6 lg:p-7 border border-slate-100 hover:border-[#BBDEFB] reveal st5 group">
+<div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-[#E3F2FD] flex items-center justify-center mb-4 sm:mb-5 group-hover:bg-[#BBDEFB] group-hover:scale-110 transition-all duration-300"><i data-lucide="download" class="w-6 h-6 sm:w-7 sm:h-7 text-[#1565C0]"></i></div>
+<h3 class="font-poppins font-semibold text-base sm:text-lg text-slate-900 mb-1.5 sm:mb-2">Import License</h3>
+<p class="text-slate-500 text-xs sm:text-sm leading-relaxed">Legal authorization to import pharmaceutical products into India.</p>
+</div>
+
+<div class="svc-card rounded-xl sm:rounded-2xl p-5 sm:p-6 lg:p-7 border hover:border-[#90CAF9] reveal st6 group shadow-lg relative overflow-hidden" style="background:linear-gradient(135deg,#0D47A1,#1565C0);border-color:#1976D2">
+<div class="absolute top-2.5 right-2.5 sm:top-3 sm:right-3 bg-[#2E7D32] text-white text-[9px] sm:text-[10px] font-bold px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-full uppercase tracking-wider">Popular</div>
+<div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl flex items-center justify-center mb-4 sm:mb-5 group-hover:scale-110 transition-all duration-300" style="background:rgba(255,255,255,.1)"><i data-lucide="globe" class="w-6 h-6 sm:w-7 sm:h-7 text-[#66BB6A]"></i></div>
+<h3 class="font-poppins font-semibold text-base sm:text-lg text-white mb-1.5 sm:mb-2">Export Drug License</h3>
+<p class="text-[#BBDEFB] text-xs sm:text-sm leading-relaxed">Export pharmaceutical products globally with proper CDSCO authorization.</p>
+</div>
+
+<div class="svc-card bg-white rounded-xl sm:rounded-2xl p-5 sm:p-6 lg:p-7 border border-slate-100 hover:border-[#C8E6C9] reveal st7 group">
+<div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-[#E8F5E9] flex items-center justify-center mb-4 sm:mb-5 group-hover:bg-[#C8E6C9] group-hover:scale-110 transition-all duration-300"><i data-lucide="refresh-cw" class="w-6 h-6 sm:w-7 sm:h-7 text-[#2E7D32]"></i></div>
+<h3 class="font-poppins font-semibold text-base sm:text-lg text-slate-900 mb-1.5 sm:mb-2">Renewal & Compliance</h3>
+<p class="text-slate-500 text-xs sm:text-sm leading-relaxed">Timely renewal support and ongoing compliance assistance for all license types.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ========== WHY CHOOSE US ========== -->
+<section class="py-16 sm:py-20 lg:py-24 bg-gradient-to-b from-slate-50 to-white relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-[#BBDEFB]/30 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+<div class="absolute bottom-0 left-0 w-48 sm:w-72 h-48 sm:h-72 bg-[#C8E6C9]/30 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2"></div>
+<div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 relative z-10">
+<div class="text-center mb-10 sm:mb-14">
+<span class="reveal inline-block text-[#2E7D32] font-semibold text-xs sm:text-sm tracking-wider uppercase mb-2 sm:mb-3">Why Choose Us</span>
+<h2 class="reveal st1 font-poppins text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold text-slate-900 mb-3 sm:mb-4">Your Trusted Licensing<br><span class="text-[#2E7D32]">Partner in Tamil Nadu</span></h2>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4 lg:gap-6">
+<div class="reveal st1 text-center p-4 sm:p-5 lg:p-6 rounded-xl sm:rounded-2xl hover:bg-white hover:shadow-lg transition-all duration-300 group">
+<div class="w-12 h-12 sm:w-16 sm:h-16 mx-auto rounded-xl sm:rounded-2xl flex items-center justify-center mb-3 sm:mb-4 group-hover:scale-110 transition-transform shadow-lg" style="background:linear-gradient(135deg,#1565C0,#0D47A1)"><i data-lucide="scale" class="w-6 h-6 sm:w-8 sm:h-8 text-white"></i></div>
+<h3 class="font-poppins font-semibold text-xs sm:text-sm lg:text-base text-slate-900 mb-0.5 sm:mb-1">100% Legal</h3>
+<p class="text-slate-500 text-[10px] sm:text-xs lg:text-sm">Fully compliant process</p>
+</div>
+<div class="reveal st2 text-center p-4 sm:p-5 lg:p-6 rounded-xl sm:rounded-2xl hover:bg-white hover:shadow-lg transition-all duration-300 group">
+<div class="w-12 h-12 sm:w-16 sm:h-16 mx-auto rounded-xl sm:rounded-2xl flex items-center justify-center mb-3 sm:mb-4 group-hover:scale-110 transition-transform shadow-lg" style="background:linear-gradient(135deg,#2E7D32,#1B5E20)"><i data-lucide="map-pin" class="w-6 h-6 sm:w-8 sm:h-8 text-white"></i></div>
+<h3 class="font-poppins font-semibold text-xs sm:text-sm lg:text-base text-slate-900 mb-0.5 sm:mb-1">TN Wide Service</h3>
+<p class="text-slate-500 text-[10px] sm:text-xs lg:text-sm">All 38 districts covered</p>
+</div>
+<div class="reveal st3 text-center p-4 sm:p-5 lg:p-6 rounded-xl sm:rounded-2xl hover:bg-white hover:shadow-lg transition-all duration-300 group">
+<div class="w-12 h-12 sm:w-16 sm:h-16 mx-auto rounded-xl sm:rounded-2xl flex items-center justify-center mb-3 sm:mb-4 group-hover:scale-110 transition-transform shadow-lg" style="background:linear-gradient(135deg,#1976D2,#1565C0)"><i data-lucide="graduation-cap" class="w-6 h-6 sm:w-8 sm:h-8 text-white"></i></div>
+<h3 class="font-poppins font-semibold text-xs sm:text-sm lg:text-base text-slate-900 mb-0.5 sm:mb-1">Expert Team</h3>
+<p class="text-slate-500 text-[10px] sm:text-xs lg:text-sm">Qualified consultants</p>
+</div>
+<div class="reveal st4 text-center p-4 sm:p-5 lg:p-6 rounded-xl sm:rounded-2xl hover:bg-white hover:shadow-lg transition-all duration-300 group">
+<div class="w-12 h-12 sm:w-16 sm:h-16 mx-auto rounded-xl sm:rounded-2xl flex items-center justify-center mb-3 sm:mb-4 group-hover:scale-110 transition-transform shadow-lg" style="background:linear-gradient(135deg,#388E3C,#2E7D32)"><i data-lucide="rocket" class="w-6 h-6 sm:w-8 sm:h-8 text-white"></i></div>
+<h3 class="font-poppins font-semibold text-xs sm:text-sm lg:text-base text-slate-900 mb-0.5 sm:mb-1">Fast Approval</h3>
+<p class="text-slate-500 text-[10px] sm:text-xs lg:text-sm">Quick processing time</p>
+</div>
+<div class="reveal st5 text-center p-4 sm:p-5 lg:p-6 rounded-xl sm:rounded-2xl hover:bg-white hover:shadow-lg transition-all duration-300 group col-span-2 sm:col-span-1">
+<div class="w-12 h-12 sm:w-16 sm:h-16 mx-auto rounded-xl sm:rounded-2xl flex items-center justify-center mb-3 sm:mb-4 group-hover:scale-110 transition-transform shadow-lg" style="background:linear-gradient(135deg,#1565C0,#2E7D32)"><i data-lucide="indian-rupee" class="w-6 h-6 sm:w-8 sm:h-8 text-white"></i></div>
+<h3 class="font-poppins font-semibold text-xs sm:text-sm lg:text-base text-slate-900 mb-0.5 sm:mb-1">Affordable</h3>
+<p class="text-slate-500 text-[10px] sm:text-xs lg:text-sm">Competitive pricing</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ========== PROCESS ========== -->
+<section id="process" class="py-16 sm:py-20 lg:py-24 bg-white relative">
+<div class="max-w-5xl mx-auto px-3 sm:px-6 lg:px-8">
+<div class="text-center mb-14 sm:mb-18 lg:mb-20">
+<span class="reveal inline-block text-[#1565C0] font-semibold text-xs sm:text-sm tracking-wider uppercase mb-2 sm:mb-3">Our Process</span>
+<h2 class="reveal st1 font-poppins text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold text-slate-900 mb-3 sm:mb-4">Simple 4-Step<br><span class="text-[#1565C0]">Licensing Process</span></h2>
+</div>
+<div class="relative">
+<div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-0.5 bg-slate-200 -translate-x-1/2"><div id="tlLine" class="tl-line w-full rounded-full" style="background:linear-gradient(to bottom,#1565C0,#2E7D32)"></div></div>
+<div class="md:hidden absolute left-5 top-0 bottom-0 w-0.5 bg-slate-200"><div id="tlLineM" class="tl-line w-full rounded-full" style="background:linear-gradient(to bottom,#1565C0,#2E7D32)"></div></div>
+
+<!-- Step 1 -->
+<div class="tl-step relative flex flex-col md:flex-row items-start md:items-center gap-4 md:gap-0 mb-12 sm:mb-14 md:mb-18 lg:mb-20">
+<div class="md:w-1/2 md:pr-12 lg:md:pr-16 md:text-right pl-12 md:pl-0">
+<div class="bg-white rounded-xl sm:rounded-2xl p-4 sm:p-5 lg:p-6 shadow-lg shadow-slate-100/80 border border-slate-100 hover:shadow-xl transition-shadow">
+<span class="text-[#1565C0] font-semibold text-xs sm:text-sm">Step 01</span>
+<h3 class="font-poppins font-bold text-base sm:text-lg lg:text-xl text-slate-900 mt-0.5 sm:mt-1 mb-1 sm:mb-2">Submit Details</h3>
+<p class="text-slate-500 text-xs sm:text-sm leading-relaxed">Fill out our simple form or call us. Share your requirements and business details.</p>
+</div>
+</div>
+<div class="absolute left-2.5 md:left-1/2 md:-translate-x-1/2 w-5 h-5 sm:w-6 sm:h-6 sm:w-7 sm:h-7 rounded-full bg-[#1565C0] border-3 sm:border-4 border-white shadow-lg flex items-center justify-center z-10"><div class="w-1.5 h-1.5 sm:w-2 sm:h-2 bg-white rounded-full"></div></div>
+<div class="md:w-1/2 md:pl-12 lg:md:pl-16 hidden md:block"></div>
+</div>
+
+<!-- Step 2 -->
+<div class="tl-step relative flex flex-col md:flex-row items-start md:items-center gap-4 md:gap-0 mb-12 sm:mb-14 md:mb-18 lg:mb-20">
+<div class="md:w-1/2 md:pr-12 lg:md:pr-16 hidden md:block"></div>
+<div class="absolute left-2.5 md:left-1/2 md:-translate-x-1/2 w-5 h-5 sm:w-6 sm:h-6 sm:w-7 sm:h-7 rounded-full bg-[#1976D2] border-3 sm:border-4 border-white shadow-lg flex items-center justify-center z-10"><div class="w-1.5 h-1.5 sm:w-2 sm:h-2 bg-white rounded-full"></div></div>
+<div class="md:w-1/2 md:pl-12 lg:md:pl-16 pl-12">
+<div class="bg-white rounded-xl sm:rounded-2xl p-4 sm:p-5 lg:p-6 shadow-lg shadow-slate-100/80 border border-slate-100 hover:shadow-xl transition-shadow">
+<span class="text-[#1976D2] font-semibold text-xs sm:text-sm">Step 02</span>
+<h3 class="font-poppins font-bold text-base sm:text-lg lg:text-xl text-slate-900 mt-0.5 sm:mt-1 mb-1 sm:mb-2">Document Verification</h3>
+<p class="text-slate-500 text-xs sm:text-sm leading-relaxed">Our experts review and verify all required documents for completeness.</p>
+</div>
+</div>
+</div>
+
+<!-- Step 3 -->
+<div class="tl-step relative flex flex-col md:flex-row items-start md:items-center gap-4 md:gap-0 mb-12 sm:mb-14 md:mb-18 lg:mb-20">
+<div class="md:w-1/2 md:pr-12 lg:md:pr-16 md:text-right pl-12 md:pl-0">
+<div class="bg-white rounded-xl sm:rounded-2xl p-4 sm:p-5 lg:p-6 shadow-lg shadow-slate-100/80 border border-slate-100 hover:shadow-xl transition-shadow">
+<span class="text-[#2E7D32] font-semibold text-xs sm:text-sm">Step 03</span>
+<h3 class="font-poppins font-bold text-base sm:text-lg lg:text-xl text-slate-900 mt-0.5 sm:mt-1 mb-1 sm:mb-2">Application Filing</h3>
+<p class="text-slate-500 text-xs sm:text-sm leading-relaxed">We file your application with the Tamil Nadu Drugs Control Administration.</p>
+</div>
+</div>
+<div class="absolute left-2.5 md:left-1/2 md:-translate-x-1/2 w-5 h-5 sm:w-6 sm:h-6 sm:w-7 sm:h-7 rounded-full bg-[#2E7D32] border-3 sm:border-4 border-white shadow-lg flex items-center justify-center z-10"><div class="w-1.5 h-1.5 sm:w-2 sm:h-2 bg-white rounded-full"></div></div>
+<div class="md:w-1/2 md:pl-12 lg:md:pl-16 hidden md:block"></div>
+</div>
+
+<!-- Step 4 -->
+<div class="tl-step relative flex flex-col md:flex-row items-start md:items-center gap-4 md:gap-0">
+<div class="md:w-1/2 md:pr-12 lg:md:pr-16 hidden md:block"></div>
+<div class="absolute left-2.5 md:left-1/2 md:-translate-x-1/2 w-5 h-5 sm:w-6 sm:h-6 sm:w-7 sm:h-7 rounded-full bg-[#1B5E20] border-3 sm:border-4 border-white shadow-lg flex items-center justify-center z-10"><div class="w-1.5 h-1.5 sm:w-2 sm:h-2 bg-white rounded-full"></div></div>
+<div class="md:w-1/2 md:pl-12 lg:md:pl-16 pl-12">
+<div class="rounded-xl sm:rounded-2xl p-4 sm:p-5 lg:p-6 shadow-lg border hover:shadow-xl transition-shadow" style="background:linear-gradient(135deg,#E8F5E9,#E3F2FD);border-color:#C8E6C9">
+<span class="text-[#2E7D32] font-semibold text-xs sm:text-sm">Step 04</span>
+<h3 class="font-poppins font-bold text-base sm:text-lg lg:text-xl text-slate-900 mt-0.5 sm:mt-1 mb-1 sm:mb-2">License Approval 🎉</h3>
+<p class="text-slate-500 text-xs sm:text-sm leading-relaxed">Receive your approved drug license. We ensure smooth handover and support.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ========== DOCUMENTS ========== -->
+<section class="py-16 sm:py-20 lg:py-24 bg-slate-50">
+<div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+<div class="text-center mb-10 sm:mb-14">
+<span class="reveal inline-block text-[#1565C0] font-semibold text-xs sm:text-sm tracking-wider uppercase mb-2 sm:mb-3">Documents Required</span>
+<h2 class="reveal st1 font-poppins text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold text-slate-900 mb-3 sm:mb-4">Keep These Documents<br><span class="text-[#1565C0]">Ready</span></h2>
+<p class="reveal st2 text-slate-500 max-w-xl mx-auto text-xs sm:text-sm lg:text-base">Basic documents needed to start your drug license application process.</p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4 lg:gap-5">
+<div class="reveal st1 bg-white rounded-xl sm:rounded-2xl p-4 sm:p-5 lg:p-6 text-center border border-slate-100 hover:border-[#BBDEFB] hover:shadow-lg transition-all duration-300 group">
+<div class="w-11 h-11 sm:w-14 sm:h-14 mx-auto rounded-xl bg-[#E3F2FD] flex items-center justify-center mb-3 sm:mb-4 group-hover:bg-[#BBDEFB] group-hover:scale-110 transition-all"><i data-lucide="fingerprint" class="w-5 h-5 sm:w-7 sm:h-7 text-[#1565C0]"></i></div>
+<h4 class="font-poppins font-semibold text-xs sm:text-sm text-slate-900">Aadhaar Card</h4>
+</div>
+<div class="reveal st2 bg-white rounded-xl sm:rounded-2xl p-4 sm:p-5 lg:p-6 text-center border border-slate-100 hover:border-[#BBDEFB] hover:shadow-lg transition-all duration-300 group">
+<div class="w-11 h-11 sm:w-14 sm:h-14 mx-auto rounded-xl bg-[#E3F2FD] flex items-center justify-center mb-3 sm:mb-4 group-hover:bg-[#BBDEFB] group-hover:scale-110 transition-all"><i data-lucide="credit-card" class="w-5 h-5 sm:w-7 sm:h-7 text-[#0D47A1]"></i></div>
+<h4 class="font-poppins font-semibold text-xs sm:text-sm text-slate-900">PAN Card</h4>
+</div>
+<div class="reveal st3 bg-white rounded-xl sm:rounded-2xl p-4 sm:p-5 lg:p-6 text-center border border-slate-100 hover:border-[#C8E6C9] hover:shadow-lg transition-all duration-300 group">
+<div class="w-11 h-11 sm:w-14 sm:h-14 mx-auto rounded-xl bg-[#E8F5E9] flex items-center justify-center mb-3 sm:mb-4 group-hover:bg-[#C8E6C9] group-hover:scale-110 transition-all"><i data-lucide="home" class="w-5 h-5 sm:w-7 sm:h-7 text-[#2E7D32]"></i></div>
+<h4 class="font-poppins font-semibold text-xs sm:text-sm text-slate-900">Premises Proof</h4>
+</div>
+<div class="reveal st4 bg-white rounded-xl sm:rounded-2xl p-4 sm:p-5 lg:p-6 text-center border border-slate-100 hover:border-[#BBDEFB] hover:shadow-lg transition-all duration-300 group">
+<div class="w-11 h-11 sm:w-14 sm:h-14 mx-auto rounded-xl bg-[#E3F2FD] flex items-center justify-center mb-3 sm:mb-4 group-hover:bg-[#BBDEFB] group-hover:scale-110 transition-all"><i data-lucide="award" class="w-5 h-5 sm:w-7 sm:h-7 text-[#1976D2]"></i></div>
+<h4 class="font-poppins font-semibold text-xs sm:text-sm text-slate-900">Qualification Certificate</h4>
+</div>
+<div class="reveal st5 bg-white rounded-xl sm:rounded-2xl p-4 sm:p-5 lg:p-6 text-center border border-slate-100 hover:border-[#C8E6C9] hover:shadow-lg transition-all duration-300 group col-span-2 sm:col-span-1">
+<div class="w-11 h-11 sm:w-14 sm:h-14 mx-auto rounded-xl bg-[#E8F5E9] flex items-center justify-center mb-3 sm:mb-4 group-hover:bg-[#C8E6C9] group-hover:scale-110 transition-all"><i data-lucide="scroll-text" class="w-5 h-5 sm:w-7 sm:h-7 text-[#388E3C]"></i></div>
+<h4 class="font-poppins font-semibold text-xs sm:text-sm text-slate-900">Affidavit</h4>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ========== GALLERY ========== -->
+<section class="py-16 sm:py-20 lg:py-24 bg-white overflow-hidden">
+<div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 mb-8 sm:mb-12">
+<div class="text-center">
+<span class="reveal inline-block text-[#1565C0] font-semibold text-xs sm:text-sm tracking-wider uppercase mb-2 sm:mb-3">Gallery</span>
+<h2 class="reveal st1 font-poppins text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold text-slate-900 mb-3 sm:mb-4">Our Work & <span class="text-[#1565C0]">Facilities</span></h2>
+</div>
+</div>
+<div class="relative">
+<div class="flex gal-track">
+<div class="flex-shrink-0 w-56 sm:w-64 md:w-72 lg:w-80 mx-2 sm:mx-3 rounded-xl sm:rounded-2xl overflow-hidden relative group img-z shadow-lg"><img src="https://picsum.photos/seed/pharmacy-shop-india/640/480.jpg" alt="Pharmacy Store" class="w-full h-40 sm:h-48 lg:h-56 object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-3 sm:p-5"><span class="text-white font-semibold text-xs sm:text-sm">Pharmacy Store Setup</span></div></div>
+<div class="flex-shrink-0 w-56 sm:w-64 md:w-72 lg:w-80 mx-2 sm:mx-3 rounded-xl sm:rounded-2xl overflow-hidden relative group img-z shadow-lg"><img src="https://picsum.photos/seed/quality-lab-test/640/480.jpg" alt="Lab Testing" class="w-full h-40 sm:h-48 lg:h-56 object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-3 sm:p-5"><span class="text-white font-semibold text-xs sm:text-sm">Quality Lab Testing</span></div></div>
+<div class="flex-shrink-0 w-56 sm:w-64 md:w-72 lg:w-80 mx-2 sm:mx-3 rounded-xl sm:rounded-2xl overflow-hidden relative group img-z shadow-lg"><img src="https://picsum.photos/seed/legal-document-file/640/480.jpg" alt="Documents" class="w-full h-40 sm:h-48 lg:h-56 object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-3 sm:p-5"><span class="text-white font-semibold text-xs sm:text-sm">Documentation Process</span></div></div>
+<div class="flex-shrink-0 w-56 sm:w-64 md:w-72 lg:w-80 mx-2 sm:mx-3 rounded-xl sm:rounded-2xl overflow-hidden relative group img-z shadow-lg"><img src="https://picsum.photos/seed/business-consult-meeting/640/480.jpg" alt="Consultation" class="w-full h-40 sm:h-48 lg:h-56 object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-3 sm:p-5"><span class="text-white font-semibold text-xs sm:text-sm">Expert Consultation</span></div></div>
+<div class="flex-shrink-0 w-56 sm:w-64 md:w-72 lg:w-80 mx-2 sm:mx-3 rounded-xl sm:rounded-2xl overflow-hidden relative group img-z shadow-lg"><img src="https://picsum.photos/seed/drug-storage-wh/640/480.jpg" alt="Warehouse" class="w-full h-40 sm:h-48 lg:h-56 object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-3 sm:p-5"><span class="text-white font-semibold text-xs sm:text-sm">Wholesale Warehouse</span></div></div>
+<div class="flex-shrink-0 w-56 sm:w-64 md:w-72 lg:w-80 mx-2 sm:mx-3 rounded-xl sm:rounded-2xl overflow-hidden relative group img-z shadow-lg"><img src="https://picsum.photos/seed/pharma-manufacture/640/480.jpg" alt="Manufacturing" class="w-full h-40 sm:h-48 lg:h-56 object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-3 sm:p-5"><span class="text-white font-semibold text-xs sm:text-sm">Manufacturing Unit</span></div></div>
+<!-- duplicate for infinite -->
+<div class="flex-shrink-0 w-56 sm:w-64 md:w-72 lg:w-80 mx-2 sm:mx-3 rounded-xl sm:rounded-2xl overflow-hidden relative group img-z shadow-lg"><img src="https://picsum.photos/seed/pharmacy-shop-india/640/480.jpg" alt="Pharmacy Store" class="w-full h-40 sm:h-48 lg:h-56 object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-3 sm:p-5"><span class="text-white font-semibold text-xs sm:text-sm">Pharmacy Store Setup</span></div></div>
+<div class="flex-shrink-0 w-56 sm:w-64 md:w-72 lg:w-80 mx-2 sm:mx-3 rounded-xl sm:rounded-2xl overflow-hidden relative group img-z shadow-lg"><img src="https://picsum.photos/seed/quality-lab-test/640/480.jpg" alt="Lab Testing" class="w-full h-40 sm:h-48 lg:h-56 object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-3 sm:p-5"><span class="text-white font-semibold text-xs sm:text-sm">Quality Lab Testing</span></div></div>
+<div class="flex-shrink-0 w-56 sm:w-64 md:w-72 lg:w-80 mx-2 sm:mx-3 rounded-xl sm:rounded-2xl overflow-hidden relative group img-z shadow-lg"><img src="https://picsum.photos/seed/legal-document-file/640/480.jpg" alt="Documents" class="w-full h-40 sm:h-48 lg:h-56 object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-3 sm:p-5"><span class="text-white font-semibold text-xs sm:text-sm">Documentation Process</span></div></div>
+<div class="flex-shrink-0 w-56 sm:w-64 md:w-72 lg:w-80 mx-2 sm:mx-3 rounded-xl sm:rounded-2xl overflow-hidden relative group img-z shadow-lg"><img src="https://picsum.photos/seed/business-consult-meeting/640/480.jpg" alt="Consultation" class="w-full h-40 sm:h-48 lg:h-56 object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-3 sm:p-5"><span class="text-white font-semibold text-xs sm:text-sm">Expert Consultation</span></div></div>
+<div class="flex-shrink-0 w-56 sm:w-64 md:w-72 lg:w-80 mx-2 sm:mx-3 rounded-xl sm:rounded-2xl overflow-hidden relative group img-z shadow-lg"><img src="https://picsum.photos/seed/drug-storage-wh/640/480.jpg" alt="Warehouse" class="w-full h-40 sm:h-48 lg:h-56 object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-3 sm:p-5"><span class="text-white font-semibold text-xs sm:text-sm">Wholesale Warehouse</span></div></div>
+<div class="flex-shrink-0 w-56 sm:w-64 md:w-72 lg:w-80 mx-2 sm:mx-3 rounded-xl sm:rounded-2xl overflow-hidden relative group img-z shadow-lg"><img src="https://picsum.photos/seed/pharma-manufacture/640/480.jpg" alt="Manufacturing" class="w-full h-40 sm:h-48 lg:h-56 object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-3 sm:p-5"><span class="text-white font-semibold text-xs sm:text-sm">Manufacturing Unit</span></div></div>
+</div>
+<div class="absolute left-0 top-0 bottom-0 w-12 sm:w-20 bg-gradient-to-r from-white to-transparent z-10 pointer-events-none"></div>
+<div class="absolute right-0 top-0 bottom-0 w-12 sm:w-20 bg-gradient-to-l from-white to-transparent z-10 pointer-events-none"></div>
+</div>
+</section>
+
+<!-- ========== TESTIMONIALS ========== -->
+<section class="py-16 sm:py-20 lg:py-24 bg-slate-50">
+<div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+<div class="text-center mb-10 sm:mb-14">
+<span class="reveal inline-block text-[#1565C0] font-semibold text-xs sm:text-sm tracking-wider uppercase mb-2 sm:mb-3">Testimonials</span>
+<h2 class="reveal st1 font-poppins text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold text-slate-900 mb-3 sm:mb-4">What Our Clients<br><span class="text-[#1565C0]">Say About Us</span></h2>
+</div>
+<div class="relative max-w-4xl mx-auto">
+<div class="overflow-hidden">
+<div id="testTrack" class="test-track flex">
+<div class="w-full flex-shrink-0 px-2 sm:px-4"><div class="bg-white rounded-xl sm:rounded-2xl p-5 sm:p-8 lg:p-10 shadow-lg shadow-slate-100 border border-slate-100 text-center"><div class="flex justify-center mb-3 sm:mb-4"><span class="text-amber-400 text-lg sm:text-xl">★★★★★</span></div><p class="text-slate-600 text-sm sm:text-base lg:text-lg leading-relaxed mb-5 sm:mb-6 italic">"Gem Sparrow made the entire drug license process so smooth. I got my retail license in Chennai within 3 weeks. Their team is highly professional and responsive."</p><div class="flex items-center justify-center gap-2.5 sm:gap-3"><div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#E3F2FD] flex items-center justify-center font-poppins font-bold text-[#0D47A1] text-sm sm:text-base">RK</div><div class="text-left"><h4 class="font-poppins font-semibold text-sm sm:text-base text-slate-900">Rajesh Kumar</h4><p class="text-slate-500 text-xs sm:text-sm">Pharmacy Owner, Chennai</p></div></div></div></div>
+<div class="w-full flex-shrink-0 px-2 sm:px-4"><div class="bg-white rounded-xl sm:rounded-2xl p-5 sm:p-8 lg:p-10 shadow-lg shadow-slate-100 border border-slate-100 text-center"><div class="flex justify-center mb-3 sm:mb-4"><span class="text-amber-400 text-lg sm:text-xl">★★★★★</span></div><p class="text-slate-600 text-sm sm:text-base lg:text-lg leading-relaxed mb-5 sm:mb-6 italic">"I needed an export drug license urgently. Gem Sparrow handled everything from documentation to CDSCO coordination. Highly recommended for export licenses!"</p><div class="flex items-center justify-center gap-2.5 sm:gap-3"><div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#E8F5E9] flex items-center justify-center font-poppins font-bold text-[#2E7D32] text-sm sm:text-base">PS</div><div class="text-left"><h4 class="font-poppins font-semibold text-sm sm:text-base text-slate-900">Priya Shanmugam</h4><p class="text-slate-500 text-xs sm:text-sm">Drug Exporter, Coimbatore</p></div></div></div></div>
+<div class="w-full flex-shrink-0 px-2 sm:px-4"><div class="bg-white rounded-xl sm:rounded-2xl p-5 sm:p-8 lg:p-10 shadow-lg shadow-slate-100 border border-slate-100 text-center"><div class="flex justify-center mb-3 sm:mb-4"><span class="text-amber-400 text-lg sm:text-xl">★★★★★</span></div><p class="text-slate-600 text-sm sm:text-base lg:text-lg leading-relaxed mb-5 sm:mb-6 italic">"Very affordable and transparent pricing. No hidden charges. They helped me with both wholesale license and renewal. Excellent service in Madurai."</p><div class="flex items-center justify-center gap-2.5 sm:gap-3"><div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#E3F2FD] flex items-center justify-center font-poppins font-bold text-[#1565C0] text-sm sm:text-base">MV</div><div class="text-left"><h4 class="font-poppins font-semibold text-sm sm:text-base text-slate-900">Murugan Velusamy</h4><p class="text-slate-500 text-xs sm:text-sm">Distributor, Madurai</p></div></div></div></div>
+<div class="w-full flex-shrink-0 px-2 sm:px-4"><div class="bg-white rounded-xl sm:rounded-2xl p-5 sm:p-8 lg:p-10 shadow-lg shadow-slate-100 border border-slate-100 text-center"><div class="flex justify-center mb-3 sm:mb-4"><span class="text-amber-400 text-lg sm:text-xl">★★★★★</span></div><p class="text-slate-600 text-sm sm:text-base lg:text-lg leading-relaxed mb-5 sm:mb-6 italic">"As a first-time pharmacy owner, I was confused about the process. Gem Sparrow guided me through every step. Got my manufacturing license without any issues."</p><div class="flex items-center justify-center gap-2.5 sm:gap-3"><div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#E8F5E9] flex items-center justify-center font-poppins font-bold text-[#388E3C] text-sm sm:text-base">AK</div><div class="text-left"><h4 class="font-poppins font-semibold text-sm sm:text-base text-slate-900">Anitha Krishnan</h4><p class="text-slate-500 text-xs sm:text-sm">Manufacturer, Salem</p></div></div></div></div>
+</div>
+</div>
+<div class="flex items-center justify-center gap-3 sm:gap-4 mt-6 sm:mt-8">
+<button onclick="prevTest()" class="w-9 h-9 sm:w-11 sm:h-11 rounded-full border border-slate-200 flex items-center justify-center hover:bg-[#E3F2FD] hover:border-[#BBDEFB] transition-colors"><i data-lucide="chevron-left" class="w-4 h-4 sm:w-5 sm:h-5 text-slate-600"></i></button>
+<div class="flex gap-1.5 sm:gap-2" id="testDots"></div>
+<button onclick="nextTest()" class="w-9 h-9 sm:w-11 sm:h-11 rounded-full border border-slate-200 flex items-center justify-center hover:bg-[#E3F2FD] hover:border-[#BBDEFB] transition-colors"><i data-lucide="chevron-right" class="w-4 h-4 sm:w-5 sm:h-5 text-slate-600"></i></button>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ========== ELIGIBILITY ========== -->
+<section id="eligibility" class="py-16 sm:py-20 lg:py-24 bg-white">
+<div class="max-w-3xl mx-auto px-3 sm:px-6 lg:px-8">
+<div class="reveal-scale rounded-2xl sm:rounded-3xl p-6 sm:p-8 lg:p-12 relative overflow-hidden shadow-2xl" style="background:linear-gradient(135deg,#0D47A1,#1565C0,#0D47A1)">
+<div class="absolute top-0 right-0 w-48 sm:w-64 h-48 sm:h-64 bg-[#2E7D32]/10 rounded-full blur-3xl"></div>
+<div class="relative z-10">
+<div class="text-center mb-6 sm:mb-8">
+<span class="inline-flex items-center gap-1.5 text-[#66BB6A] text-xs sm:text-sm font-semibold mb-2 sm:mb-3"><i data-lucide="search" class="w-3.5 h-3.5 sm:w-4 sm:h-4"></i>Free Tool</span>
+<h2 class="font-poppins text-xl sm:text-2xl lg:text-3xl font-bold text-white mb-1.5 sm:mb-2">Check Your Eligibility</h2>
+<p class="text-[#BBDEFB] text-xs sm:text-sm">Find out if you qualify for a drug license in 30 seconds</p>
+</div>
+<div id="eqForm" class="space-y-3 sm:space-y-4">
+<div><select id="eqLic" class="w-full border border-white/20 rounded-xl px-3.5 sm:px-4 py-3 sm:py-3.5 text-white focus:border-[#66BB6A] focus:ring-2 focus:ring-[#66BB6A]/20 outline-none transition-all text-sm" style="background:rgba(255,255,255,.08)" onchange="eqNext1()"><option value="" class="text-slate-800">Select License Type</option><option value="retail" class="text-slate-800">Retail Drug License</option><option value="wholesale" class="text-slate-800">Wholesale Drug License</option><option value="manufacturing" class="text-slate-800">Manufacturing License</option><option value="export" class="text-slate-800">Export Drug License</option><option value="import" class="text-slate-800">Import License</option></select></div>
+<div id="eqS2" class="hidden"><select id="eqQual" class="w-full border border-white/20 rounded-xl px-3.5 sm:px-4 py-3 sm:py-3.5 text-white focus:border-[#66BB6A] focus:ring-2 focus:ring-[#66BB6A]/20 outline-none transition-all text-sm" style="background:rgba(255,255,255,.08)" onchange="eqNext2()"><option value="" class="text-slate-800">Your Qualification</option><option value="pharmacist" class="text-slate-800">B.Pharm / D.Pharm</option><option value="science" class="text-slate-800">Science Graduate</option><option value="other" class="text-slate-800">Other Qualification</option></select></div>
+<div id="eqS3" class="hidden"><select id="eqPre" class="w-full border border-white/20 rounded-xl px-3.5 sm:px-4 py-3 sm:py-3.5 text-white focus:border-[#66BB6A] focus:ring-2 focus:ring-[#66BB6A]/20 outline-none transition-all text-sm" style="background:rgba(255,255,255,.08)" onchange="eqCheck()"><option value="" class="text-slate-800">Do you have premises?</option><option value="yes" class="text-slate-800">Yes, I have a premises</option><option value="no" class="text-slate-800">No, not yet</option></select></div>
+<div id="eqRes" class="hidden text-center py-3 sm:py-4"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section id="faq" class="py-16 sm:py-20 lg:py-24 bg-slate-50">
+<div class="max-w-3xl mx-auto px-3 sm:px-6 lg:px-8">
+<div class="text-center mb-10 sm:mb-14">
+<span class="reveal inline-block text-[#1565C0] font-semibold text-xs sm:text-sm tracking-wider uppercase mb-2 sm:mb-3">FAQ</span>
+<h2 class="reveal st1 font-poppins text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold text-slate-900 mb-3 sm:mb-4">Frequently Asked<br><span class="text-[#1565C0]">Questions</span></h2>
+</div>
+<div class="space-y-2.5 sm:space-y-3 reveal st2">
+<div class="faq-item bg-white rounded-xl sm:rounded-xl border border-slate-100 overflow-hidden hover:border-[#BBDEFB] transition-colors"><button onclick="togFaq(this)" class="w-full flex items-center justify-between p-4 sm:p-5 text-left"><span class="font-poppins font-semibold text-xs sm:text-sm lg:text-base text-slate-900 pr-4">What is the processing time for a drug license in Tamil Nadu?</span><span class="faq-ico text-[#1565C0] flex-shrink-0"><i data-lucide="plus" class="w-4 h-4 sm:w-5 sm:h-5"></i></span></button><div class="faq-a px-4 sm:px-5 text-slate-500 text-xs sm:text-sm leading-relaxed">Typically, a retail or wholesale drug license takes 15-30 working days. Manufacturing and export licenses may take 30-60 days depending on CDSCO processing. We ensure the fastest possible approval.</div></div>
+<div class="faq-item bg-white rounded-xl border border-slate-100 overflow-hidden hover:border-[#BBDEFB] transition-colors"><button onclick="togFaq(this)" class="w-full flex items-center justify-between p-4 sm:p-5 text-left"><span class="font-poppins font-semibold text-xs sm:text-sm lg:text-base text-slate-900 pr-4">What is the cost of a drug license consultancy?</span><span class="faq-ico text-[#1565C0] flex-shrink-0"><i data-lucide="plus" class="w-4 h-4 sm:w-5 sm:h-5"></i></span></button><div class="faq-a px-4 sm:px-5 text-slate-500 text-xs sm:text-sm leading-relaxed">Our consultancy fees are affordable and transparent with no hidden charges. Contact us for a customized quote based on your license type and requirements. We currently offer 20% discount for new clients.</div></div>
+<div class="faq-item bg-white rounded-xl border border-slate-100 overflow-hidden hover:border-[#BBDEFB] transition-colors"><button onclick="togFaq(this)" class="w-full flex items-center justify-between p-4 sm:p-5 text-left"><span class="font-poppins font-semibold text-xs sm:text-sm lg:text-base text-slate-900 pr-4">Do I need a pharmacist to get a retail drug license?</span><span class="faq-ico text-[#1565C0] flex-shrink-0"><i data-lucide="plus" class="w-4 h-4 sm:w-5 sm:h-5"></i></span></button><div class="faq-a px-4 sm:px-5 text-slate-500 text-xs sm:text-sm leading-relaxed">Yes, for a retail drug license, you need a registered pharmacist (B.Pharm or D.Pharm) as the competent person. We can guide you on the requirements and help connect with qualified pharmacists.</div></div>
+<div class="faq-item bg-white rounded-xl border border-slate-100 overflow-hidden hover:border-[#BBDEFB] transition-colors"><button onclick="togFaq(this)" class="w-full flex items-center justify-between p-4 sm:p-5 text-left"><span class="font-poppins font-semibold text-xs sm:text-sm lg:text-base text-slate-900 pr-4">What is an Export Drug License and who needs it?</span><span class="faq-ico text-[#1565C0] flex-shrink-0"><i data-lucide="plus" class="w-4 h-4 sm:w-5 sm:h-5"></i></span></button><div class="faq-a px-4 sm:px-5 text-slate-500 text-xs sm:text-sm leading-relaxed">An Export Drug License is required for any business that wants to export pharmaceutical products from India. It is issued by CDSCO and requires compliance with WHO-GMP standards. We specialize in export license applications.</div></div>
+<div class="faq-item bg-white rounded-xl border border-slate-100 overflow-hidden hover:border-[#BBDEFB] transition-colors"><button onclick="togFaq(this)" class="w-full flex items-center justify-between p-4 sm:p-5 text-left"><span class="font-poppins font-semibold text-xs sm:text-sm lg:text-base text-slate-900 pr-4">Do you provide services across all Tamil Nadu districts?</span><span class="faq-ico text-[#1565C0] flex-shrink-0"><i data-lucide="plus" class="w-4 h-4 sm:w-5 sm:h-5"></i></span></button><div class="faq-a px-4 sm:px-5 text-slate-500 text-xs sm:text-sm leading-relaxed">Yes, we provide drug license consultancy services across all 38 districts of Tamil Nadu. Whether you're in Chennai, Coimbatore, Madurai, or any other district, we handle the process end-to-end.</div></div>
+<div class="faq-item bg-white rounded-xl border border-slate-100 overflow-hidden hover:border-[#BBDEFB] transition-colors"><button onclick="togFaq(this)" class="w-full flex items-center justify-between p-4 sm:p-5 text-left"><span class="font-poppins font-semibold text-xs sm:text-sm lg:text-base text-slate-900 pr-4">What happens after I submit the lead form?</span><span class="faq-ico text-[#1565C0] flex-shrink-0"><i data-lucide="plus" class="w-4 h-4 sm:w-5 sm:h-5"></i></span></button><div class="faq-a px-4 sm:px-5 text-slate-500 text-xs sm:text-sm leading-relaxed">Our consultant will call you within 30 minutes to understand your requirements. We'll provide a free consultation, explain the process, and share a detailed quote. No obligation to proceed.</div></div>
+</div>
+</div>
+</section>
+
+<!-- ========== DISTRICTS ========== -->
+<section id="districts" class="py-16 sm:py-20 lg:py-24 bg-white">
+<div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+<div class="text-center mb-10 sm:mb-14">
+<span class="reveal inline-block text-[#1565C0] font-semibold text-xs sm:text-sm tracking-wider uppercase mb-2 sm:mb-3">Our Coverage</span>
+<h2 class="reveal st1 font-poppins text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold text-slate-900 mb-3 sm:mb-4">Serving All <span class="text-[#1565C0]">38 Districts</span> of Tamil Nadu</h2>
+<p class="reveal st2 text-slate-500 max-w-xl mx-auto text-xs sm:text-sm lg:text-base">We provide drug license consultancy services across every district in Tamil Nadu.</p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2 sm:gap-3 reveal st3" id="distGrid"></div>
+</div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section id="about" class="py-16 sm:py-20 lg:py-24 bg-gradient-to-b from-slate-50 to-white relative overflow-hidden">
+<div class="absolute top-1/2 left-0 w-48 sm:w-72 h-48 sm:h-72 bg-[#BBDEFB]/25 rounded-full blur-3xl -translate-y-1/2 -translate-x-1/2"></div>
+<div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 relative z-10">
+<div class="grid md:grid-cols-2 gap-8 sm:gap-10 lg:gap-16 items-center">
+<div class="reveal-left">
+<span class="inline-block text-[#1565C0] font-semibold text-xs sm:text-sm tracking-wider uppercase mb-2 sm:mb-3">About Us</span>
+<h2 class="font-poppins text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold text-slate-900 mb-4 sm:mb-6 leading-tight">5+ Years of Trusted<br><span class="text-[#1565C0]">Drug License Expertise</span></h2>
+<p class="text-slate-500 text-sm sm:text-base leading-relaxed mb-4 sm:mb-6">Gem Sparrow Life Science is a leading drug license consultancy firm based in Tamil Nadu. We specialize in helping pharmacies, distributors, manufacturers, and exporters obtain and maintain their drug licenses with complete legal compliance.</p>
+<p class="text-slate-500 text-sm sm:text-base leading-relaxed mb-6 sm:mb-8">Our team of experienced consultants understands the intricacies of Tamil Nadu Drugs Control Administration and CDSCO regulations, ensuring a smooth and hassle-free licensing experience for every client.</p>
+<div class="grid grid-cols-2 gap-2.5 sm:gap-3 mb-6 sm:mb-8">
+<div class="flex items-center gap-2 sm:gap-3"><div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg bg-[#E3F2FD] flex items-center justify-center flex-shrink-0"><i data-lucide="check" class="w-4 h-4 sm:w-5 sm:h-5 text-[#1565C0]"></i></div><span class="text-xs sm:text-sm font-medium text-slate-700">Licensed Consultants</span></div>
+<div class="flex items-center gap-2 sm:gap-3"><div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg bg-[#E8F5E9] flex items-center justify-center flex-shrink-0"><i data-lucide="check" class="w-4 h-4 sm:w-5 sm:h-5 text-[#2E7D32]"></i></div><span class="text-xs sm:text-sm font-medium text-slate-700">Government Approved</span></div>
+<div class="flex items-center gap-2 sm:gap-3"><div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg bg-[#E3F2FD] flex items-center justify-center flex-shrink-0"><i data-lucide="check" class="w-4 h-4 sm:w-5 sm:h-5 text-[#1976D2]"></i></div><span class="text-xs sm:text-sm font-medium text-slate-700">100+ Happy Clients</span></div>
+<div class="flex items-center gap-2 sm:gap-3"><div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg bg-[#E8F5E9] flex items-center justify-center flex-shrink-0"><i data-lucide="check" class="w-4 h-4 sm:w-5 sm:h-5 text-[#388E3C]"></i></div><span class="text-xs sm:text-sm font-medium text-slate-700">All TN Districts</span></div>
+</div>
+<div class="flex flex-wrap gap-2.5 sm:gap-4">
+<a href="#leadForm" class="btn-b bg-[#1565C0] hover:bg-[#0D47A1] text-white px-4 sm:px-6 py-2.5 sm:py-3 rounded-full font-semibold text-xs sm:text-sm flex items-center gap-1.5 sm:gap-2"><i data-lucide="message-circle" class="w-3.5 h-3.5 sm:w-4 sm:h-4"></i>Get Free Consultation</a>
+<a href="tel:+919600348517" class="btn-b bg-[#2E7D32] hover:bg-[#1B5E20] text-white px-4 sm:px-6 py-2.5 sm:py-3 rounded-full font-semibold text-xs sm:text-sm flex items-center gap-1.5 sm:gap-2"><i data-lucide="phone" class="w-3.5 h-3.5 sm:w-4 sm:h-4"></i>Call Us Now</a>
+</div>
+</div>
+<div class="reveal-right">
+<div class="relative">
+<div class="rounded-2xl sm:rounded-3xl p-4 sm:p-6 lg:p-8" style="background:linear-gradient(135deg,#E3F2FD,#E8F5E9)">
+<img src="https://picsum.photos/seed/professional-team-office-india/600/500.jpg" alt="Gem Sparrow Team" class="w-full rounded-xl sm:rounded-2xl shadow-xl">
+</div>
+<div class="absolute -bottom-4 sm:-bottom-6 -left-3 sm:-left-6 bg-white rounded-xl sm:rounded-2xl p-3.5 sm:p-5 shadow-xl shadow-slate-200 border border-slate-100 bpulse"><div class="text-2xl sm:text-3xl font-poppins font-bold text-[#1565C0]">100+</div><div class="text-[10px] sm:text-sm text-slate-500">Clients Served</div></div>
+<div class="absolute -top-3 sm:-top-6 -right-3 sm:-right-6 bg-white rounded-xl sm:rounded-2xl p-3.5 sm:p-5 shadow-xl shadow-slate-200 border border-slate-100"><div class="text-2xl sm:text-3xl font-poppins font-bold text-[#2E7D32]">5+</div><div class="text-[10px] sm:text-sm text-slate-500">Years Experience</div></div>
+</div>
+</div>
+</div>
+<div class="grid md:grid-cols-2 gap-4 sm:gap-6 mt-12 sm:mt-16 lg:mt-20">
+<div class="reveal st1 bg-white rounded-xl sm:rounded-2xl p-5 sm:p-7 lg:p-8 border border-slate-100 shadow-sm hover:shadow-lg transition-shadow">
+<div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-[#E3F2FD] flex items-center justify-center mb-3 sm:mb-4"><i data-lucide="target" class="w-5 h-5 sm:w-6 sm:h-6 text-[#1565C0]"></i></div>
+<h3 class="font-poppins font-bold text-lg sm:text-xl text-slate-900 mb-2 sm:mb-3">Our Mission</h3>
+<p class="text-slate-500 text-sm sm:text-base leading-relaxed">To make drug licensing accessible, affordable, and hassle-free for every aspiring pharmacy owner and pharmaceutical business in Tamil Nadu through expert guidance and complete legal support.</p>
+</div>
+<div class="reveal st2 bg-white rounded-xl sm:rounded-2xl p-5 sm:p-7 lg:p-8 border border-slate-100 shadow-sm hover:shadow-lg transition-shadow">
+<div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-[#E8F5E9] flex items-center justify-center mb-3 sm:mb-4"><i data-lucide="eye" class="w-5 h-5 sm:w-6 sm:h-6 text-[#2E7D32]"></i></div>
+<h3 class="font-poppins font-bold text-lg sm:text-xl text-slate-900 mb-2 sm:mb-3">Our Vision</h3>
+<p class="text-slate-500 text-sm sm:text-base leading-relaxed">To become Tamil Nadu's most trusted drug license consultancy, known for transparency, speed, and client success — empowering a compliant and thriving pharmaceutical ecosystem.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ========== CTA ========== -->
+<section class="py-14 sm:py-18 lg:py-20 relative overflow-hidden" style="background:linear-gradient(135deg,#0D47A1,#1565C0,#2E7D32)">
+<div class="absolute inset-0 opacity-10"><div class="absolute top-8 left-8 w-32 sm:w-40 border border-white rounded-full"></div><div class="absolute bottom-8 right-8 w-48 sm:w-60 border border-white rounded-full"></div></div>
+<div class="max-w-4xl mx-auto px-3 sm:px-6 text-center relative z-10">
+<h2 class="reveal font-poppins text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold text-white mb-4 sm:mb-6">Start Your Drug License<br>Process Today</h2>
+<p class="reveal st1 text-[#BBDEFB] text-sm sm:text-base lg:text-lg mb-8 sm:mb-10 max-w-2xl mx-auto">Don't delay your business dreams. Get expert consultation and fast-track your drug license approval.</p>
+<div class="reveal st2 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+<a href="#leadForm" class="btn-b bg-[#2E7D32] hover:bg-[#1B5E20] text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold text-sm sm:text-base shadow-xl flex items-center gap-2 w-full sm:w-auto justify-center"><i data-lucide="file-text" class="w-4 h-4 sm:w-5 sm:h-5"></i>Apply Now</a>
+<a href="https://wa.me/919600348517?text=Hi%2C%20I%20need%20help%20with%20drug%20license%20consultancy" target="_blank" class="btn-b text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold text-sm sm:text-base flex items-center gap-2 w-full sm:w-auto justify-center" style="background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(8px)"><i data-lucide="message-circle" class="w-4 h-4 sm:w-5 sm:h-5"></i>WhatsApp Now</a>
+</div>
+</div>
+</section>
+
+<!-- ========== CONTACT + FORM ========== -->
+<section id="contact" class="py-16 sm:py-20 lg:py-24 bg-white">
+<div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+<div class="text-center mb-10 sm:mb-14">
+<span class="reveal inline-block text-[#1565C0] font-semibold text-xs sm:text-sm tracking-wider uppercase mb-2 sm:mb-3">Contact Us</span>
+<h2 class="reveal st1 font-poppins text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold text-slate-900 mb-3 sm:mb-4">Get In <span class="text-[#1565C0]">Touch</span></h2>
+</div>
+<div class="grid lg:grid-cols-5 gap-6 sm:gap-8 lg:gap-10">
+<div class="lg:col-span-2 reveal-left">
+<div class="space-y-3 sm:space-y-4 mb-6 sm:mb-8">
+<a href="tel:+919600348517" class="flex items-center gap-3 sm:gap-4 p-3 sm:p-4 rounded-xl bg-slate-50 hover:bg-[#E3F2FD] transition-colors group">
+<div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-[#E3F2FD] flex items-center justify-center group-hover:bg-[#BBDEFB] transition-colors flex-shrink-0"><i data-lucide="phone" class="w-4 h-4 sm:w-5 sm:h-5 text-[#1565C0]"></i></div>
+<div><div class="text-[10px] sm:text-xs text-slate-500 mb-0.5">Phone</div><div class="font-semibold text-sm sm:text-base text-slate-900">+91 96003 48517</div></div>
+</a>
+<a href="mailto:gemsparrowlifescience@gmail.com" class="flex items-center gap-3 sm:gap-4 p-3 sm:p-4 rounded-xl bg-slate-50 hover:bg-[#E8F5E9] transition-colors group">
+<div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-[#E8F5E9] flex items-center justify-center group-hover:bg-[#C8E6C9] transition-colors flex-shrink-0"><i data-lucide="mail" class="w-4 h-4 sm:w-5 sm:h-5 text-[#2E7D32]"></i></div>
+<div><div class="text-[10px] sm:text-xs text-slate-500 mb-0.5">Email</div><div class="font-semibold text-xs sm:text-sm text-slate-900 break-all">gemsparrowlifescience@gmail.com</div></div>
+</a>
+<a href="https://wa.me/919600348517" target="_blank" class="flex items-center gap-3 sm:gap-4 p-3 sm:p-4 rounded-xl bg-slate-50 hover:bg-green-50 transition-colors group">
+<div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-green-50 flex items-center justify-center group-hover:bg-green-100 transition-colors flex-shrink-0"><i data-lucide="message-circle" class="w-4 h-4 sm:w-5 sm:h-5 text-green-600"></i></div>
+<div><div class="text-[10px] sm:text-xs text-slate-500 mb-0.5">WhatsApp</div><div class="font-semibold text-sm sm:text-base text-slate-900">Chat with us</div></div>
+</a>
+</div>
+<div class="rounded-xl sm:rounded-2xl overflow-hidden border border-slate-100 shadow-sm h-48 sm:h-56 lg:h-64">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d124842.23642449982!2d80.06889877910156!3d13.047814800000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5265ea4f9d3361%3A0x6ef95e562e3f9b61!2sChennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1700000000000" width="100%" height="100%" style="border:0" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+</div>
+
+<!-- LEAD FORM -->
+<div class="lg:col-span-3 reveal-right">
+<div id="leadForm" class="bg-gradient-to-br from-slate-50 to-white rounded-2xl sm:rounded-3xl p-5 sm:p-8 lg:p-10 border border-slate-100 shadow-xl shadow-slate-100/50 relative">
+<div class="absolute -top-3 sm:-top-4 left-6 sm:left-8 text-white text-[9px] sm:text-[10px] sm:text-xs font-bold px-3 sm:px-4 py-1 sm:py-1.5 rounded-full uppercase tracking-wider" style="background:linear-gradient(90deg,#1565C0,#2E7D32)">Free Consultation</div>
+<h3 class="font-poppins font-bold text-lg sm:text-xl lg:text-2xl text-slate-900 mt-3 sm:mt-4 mb-1.5 sm:mb-2">Apply for Drug License</h3>
+<p class="text-slate-500 text-xs sm:text-sm mb-6 sm:mb-8">Fill the form below and our expert will call you within 30 minutes.</p>
+
+<form id="mainForm" onsubmit="submitForm(event)" novalidate>
+<div class="grid sm:grid-cols-2 gap-3.5 sm:gap-5 mb-3.5 sm:mb-5">
+<div><label class="block text-xs sm:text-sm font-medium text-slate-700 mb-1 sm:mb-1.5">Full Name *</label><input type="text" id="fName" placeholder="Your name" required class="fi w-full rounded-xl px-3 sm:px-4 py-2.5 sm:py-3 text-sm bg-white"><span class="text-red-500 text-[10px] sm:text-xs mt-1 hidden" id="errN">Please enter your name</span></div>
+<div><label class="block text-xs sm:text-sm font-medium text-slate-700 mb-1 sm:mb-1.5">Phone Number *</label><input type="tel" id="fPhone" placeholder="+91 XXXXX XXXXX" required pattern="[0-9]{10}" class="fi w-full rounded-xl px-3 sm:px-4 py-2.5 sm:py-3 text-sm bg-white"><span class="text-red-500 text-[10px] sm:text-xs mt-1 hidden" id="errP">Enter valid 10-digit number</span></div>
+</div>
+<div class="grid sm:grid-cols-2 gap-3.5 sm:gap-5 mb-3.5 sm:mb-5">
+<div><label class="block text-xs sm:text-sm font-medium text-slate-700 mb-1 sm:mb-1.5">Email</label><input type="email" id="fEmail" placeholder="your@email.com" class="fi w-full rounded-xl px-3 sm:px-4 py-2.5 sm:py-3 text-sm bg-white"></div>
+<div><label class="block text-xs sm:text-sm font-medium text-slate-700 mb-1 sm:mb-1.5">District *</label><select id="fDist" required class="fi w-full rounded-xl px-3 sm:px-4 py-2.5 sm:py-3 text-sm bg-white text-slate-700"><option value="">Select District</option></select><span class="text-red-500 text-[10px] sm:text-xs mt-1 hidden" id="errD">Please select a district</span></div>
+</div>
+<div class="mb-3.5 sm:mb-5"><label class="block text-xs sm:text-sm font-medium text-slate-700 mb-1 sm:mb-1.5">License Type *</label><select id="fLic" required class="fi w-full rounded-xl px-3 sm:px-4 py-2.5 sm:py-3 text-sm bg-white text-slate-700"><option value="">Select License Type</option><option>Retail Drug License</option><option>Wholesale Drug License</option><option>Manufacturing License</option><option>Loan License</option><option>Import License</option><option>Export Drug License</option><option>Renewal & Compliance</option></select><span class="text-red-500 text-[10px] sm:text-xs mt-1 hidden" id="errL">Please select a license type</span></div>
+<div class="mb-5 sm:mb-6"><label class="block text-xs sm:text-sm font-medium text-slate-700 mb-1 sm:mb-1.5">Message</label><textarea id="fMsg" rows="3" placeholder="Tell us about your requirement..." class="fi w-full rounded-xl px-3 sm:px-4 py-2.5 sm:py-3 text-sm bg-white resize-none"></textarea></div>
+<button type="submit" id="subBtn" class="btn-b w-full bg-[#2E7D32] hover:bg-[#1B5E20] text-white py-3 sm:py-3.5 lg:py-4 rounded-xl font-semibold text-sm sm:text-base flex items-center justify-center gap-2 shadow-lg shadow-green-900/20"><i data-lucide="send" class="w-4 h-4 sm:w-5 sm:h-5"></i><span>Submit & Get Free Consultation</span></button>
+<p class="text-center text-[10px] sm:text-xs text-slate-400 mt-3 sm:mt-4 flex items-center justify-center gap-1"><i data-lucide="lock" class="w-3 h-3"></i>Your information is 100% secure and confidential</p>
+</form>
+
+<div id="formOk" class="hidden text-center py-6 sm:py-8">
+<div class="w-16 h-16 sm:w-20 sm:h-20 mx-auto rounded-full bg-[#E8F5E9] flex items-center justify-center mb-4 sm:mb-6"><i data-lucide="check-circle-2" class="w-8 h-8 sm:w-10 sm:h-10 text-[#2E7D32]"></i></div>
+<h3 class="font-poppins font-bold text-xl sm:text-2xl text-slate-900 mb-1.5 sm:mb-2">Thank You! 🎉</h3>
+<p class="text-slate-500 text-sm sm:text-base mb-5 sm:mb-6">Your form has been submitted. Our expert will call you within 30 minutes.</p>
+<a id="waCont" href="https://wa.me/919600348517" target="_blank" class="btn-b inline-flex bg-green-600 hover:bg-green-700 text-white px-5 sm:px-6 py-2.5 sm:py-3 rounded-full font-semibold text-xs sm:text-sm items-center gap-2"><i data-lucide="message-circle" class="w-4 h-4"></i>Continue on WhatsApp</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="text-white relative overflow-hidden" style="background:linear-gradient(135deg,#0a1628,#0D47A1,#0a1628)">
+<div class="absolute top-0 left-0 right-0 h-px" style="background:linear-gradient(90deg,transparent,#1565C0,transparent)"></div>
+<div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-12 sm:py-16">
+<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10">
+<div>
+<div class="flex items-center gap-2.5 mb-4 sm:mb-5">
+<div class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg flex items-center justify-center" style="background:linear-gradient(135deg,#1565C0,#2E7D32)">
+<svg viewBox="0 0 48 48" fill="none" class="w-5 h-5 sm:w-6 sm:h-6"><path d="M24 4L32 18L24 44L16 18L24 4Z" fill="rgba(255,255,255,0.95)"/><path d="M6 28C10 22 16 20 24 24C20 20 14 20 8 26Z" fill="rgba(255,255,255,0.7)"/><circle cx="34" cy="10" r="1.5" fill="rgba(255,255,255,0.8)"/></svg>
+</div>
+<div><span class="font-poppins font-bold text-sm sm:text-base block">Gem Sparrow</span><span class="text-[10px] sm:text-xs text-slate-400 block">Life Science</span></div>
+</div>
+<p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-3 sm:mb-4">Your trusted partner for drug license consultancy in Tamil Nadu. Expert support for retail, wholesale, manufacturing & export licenses.</p>
+<div class="flex items-center gap-1.5 text-xs sm:text-sm text-[#66BB6A]"><i data-lucide="shield-check" class="w-3.5 h-3.5 sm:w-4 sm:h-4"></i>Government Compliant</div>
+</div>
+<div>
+<h4 class="font-poppins font-semibold text-sm sm:text-base mb-3 sm:mb-4">Services</h4>
+<ul class="space-y-2 sm:space-y-2.5 text-xs sm:text-sm text-slate-400">
+<li><a href="#services" class="hover:text-white transition-colors">Retail Drug License</a></li>
+<li><a href="#services" class="hover:text-white transition-colors">Wholesale Drug License</a></li>
+<li><a href="#services" class="hover:text-white transition-colors">Manufacturing License</a></li>
+<li><a href="#services" class="hover:text-white transition-colors">Export Drug License</a></li>
+<li><a href="#services" class="hover:text-white transition-colors">Import License</a></li>
+<li><a href="#services" class="hover:text-white transition-colors">Renewal & Compliance</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-poppins font-semibold text-sm sm:text-base mb-3 sm:mb-4">Quick Links</h4>
+<ul class="space-y-2 sm:space-y-2.5 text-xs sm:text-sm text-slate-400">
+<li><a href="#services" class="hover:text-white transition-colors">Our Services</a></li>
+<li><a href="#process" class="hover:text-white transition-colors">How It Works</a></li>
+<li><a href="#districts" class="hover:text-white transition-colors">District Coverage</a></li>
+<li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
+<li><a href="#faq" class="hover:text-white transition-colors">FAQ</a></li>
+<li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-poppins font-semibold text-sm sm:text-base mb-3 sm:mb-4">Contact</h4>
+<ul class="space-y-2.5 sm:space-y-3 text-xs sm:text-sm text-slate-400">
+<li class="flex items-center gap-2"><i data-lucide="phone" class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#42A5F5]"></i><a href="tel:+919600348517" class="hover:text-white transition-colors">+91 96003 48517</a></li>
+<li class="flex items-start gap-2"><i data-lucide="mail" class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#66BB6A] mt-0.5"></i><a href="mailto:gemsparrowlifescience@gmail.com" class="hover:text-white transition-colors break-all">gemsparrowlifescience@gmail.com</a></li>
+<li class="flex items-center gap-2"><i data-lucide="map-pin" class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#42A5F5]"></i>Chennai, Tamil Nadu, India</li>
+</ul>
+<div class="mt-4 sm:mt-5"><a href="https://wa.me/919600348517" target="_blank" class="inline-flex items-center gap-1.5 sm:gap-2 bg-green-600 hover:bg-green-700 text-white px-3 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-colors"><i data-lucide="message-circle" class="w-3.5 h-3.5 sm:w-4 sm:h-4"></i>WhatsApp Us</a></div>
+</div>
+</div>
+<div class="mt-10 sm:mt-12 pt-6 sm:pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 text-[10px] sm:text-xs text-slate-500">
+<p>© 2025 Gem Sparrow Life Science. All rights reserved.</p>
+<p class="flex items-center gap-1">Made with <span class="text-red-400">❤</span> in Tamil Nadu</p>
+</div>
+</div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<div class="fixed bottom-4 sm:bottom-6 right-4 sm:right-6 z-50 flex flex-col gap-2.5 sm:gap-3">
+<a href="https://wa.me/919600348517?text=Hi%2C%20I%20need%20help%20with%20drug%20license%20consultancy" target="_blank" class="fl-btn relative w-12 h-12 sm:w-14 sm:h-14 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center shadow-xl shadow-green-500/30 transition-colors"><i data-lucide="message-circle" class="w-6 h-6 sm:w-7 sm:h-7 text-white"></i></a>
+<a href="tel:+919600348517" class="fl-btn relative w-12 h-12 sm:w-14 sm:h-14 bg-[#1565C0] hover:bg-[#0D47A1] rounded-full flex items-center justify-center shadow-xl shadow-blue-900/30 transition-colors"><i data-lucide="phone" class="w-5 h-5 sm:w-6 sm:h-6 text-white"></i></a>
+</div>
+
+<!-- SCROLL TOP -->
+<button id="scTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" class="fixed bottom-4 sm:bottom-6 left-4 sm:left-6 z-50 w-10 h-10 sm:w-12 sm:h-12 bg-white border border-slate-200 rounded-full flex items-center justify-center shadow-lg hover:shadow-xl transition-all opacity-0 translate-y-4 pointer-events-none"><i data-lucide="chevron-up" class="w-4 h-4 sm:w-5 sm:h-5 text-slate-700"></i></button>
+
+<!-- SEO STRUCTURED DATA -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Gem Sparrow Life Science","description":"Drug License Consultancy Service in Tamil Nadu","telephone":"+919600348517","email":"gemsparrowlifescience@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Chennai","addressRegion":"Tamil Nadu","addressCountry":"IN"},"areaServed":{"@type":"State","name":"Tamil Nadu"}}</script>
+
+<script>
+lucide.createIcons();
+
+// PARTICLES
+(function(){const c=document.getElementById('particles');for(let i=0;i<18;i++){const p=document.createElement('div');p.className='particle';const s=Math.random()*5+2;p.style.cssText=`width:${s}px;height:${s}px;left:${Math.random()*100}%;animation-duration:${Math.random()*12+10}s;animation-delay:${Math.random()*10}s`;c.appendChild(p)}})();
+
+// DISTRICTS
+const dists=['Ariyalur','Chengalpattu','Chennai','Coimbatore','Cuddalore','Dharmapuri','Dindigul','Erode','Kallakurichi','Kanchipuram','Kanyakumari','Karur','Krishnagiri','Madurai','Mayiladuthurai','Nagapattinam','Namakkal','Nilgiris','Perambalur','Pudukkottai','Ramanathapuram','Ranipet','Salem','Sivaganga','Tenkasi','Thanjavur','Theni','Thoothukudi','Tiruchirappalli','Tirunelveli','Tirupattur','Tiruppur','Tiruvallur','Tiruvannamalai','Tiruvarur','Vellore','Viluppuram','Virudhunagar'];
+const major=new Set(['Chennai','Coimbatore','Madurai','Salem','Vellore','Tiruchirappalli','Tirunelveli']);
+const dg=document.getElementById('distGrid');
+const fd=document.getElementById('fDist');
+dists.forEach(d=>{
+const hl=major.has(d);
+dg.innerHTML+=`<div class="dist-chip rounded-lg sm:rounded-xl px-2 sm:px-4 py-2 sm:py-3 text-center text-[10px] sm:text-xs lg:text-sm font-medium ${hl?'bg-[#E3F2FD] border border-[#BBDEFB] text-[#0D47A1] font-bold':'bg-slate-50 border border-slate-100 text-slate-700 hover:bg-[#E3F2FD] hover:border-[#BBDEFB] hover:text-[#0D47A1]'} cursor-default flex items-center justify-center gap-1 sm:gap-1.5"><svg class="w-3 h-3 sm:w-3.5 sm:h-3.5 ${hl?'text-[#1565C0]':'text-[#90CAF9]'}" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>${d}</div>`;
+fd.innerHTML+=`<option value="${d}">${d}</option>`;
+});
+
+// STICKY HEADER
+const hd=document.getElementById('mainHd');
+const ob=document.getElementById('offerBanner');
+let bh=ob?ob.offsetHeight:0;
+window.addEventListener('scroll',()=>{
+const y=window.scrollY;
+y>(bh+40)?hd.classList.add('hd-scrolled'):hd.classList.remove('hd-scrolled');
+const st=document.getElementById('scTop');
+if(y>500){st.style.opacity='1';st.style.transform='translateY(0)';st.style.pointerEvents='auto'}else{st.style.opacity='0';st.style.transform='translateY(16px)';st.style.pointerEvents='none'}
+});
+
+// MOBILE MENU
+function toggleMob(){document.getElementById('mobMenu').classList.toggle('open');document.body.style.overflow=document.getElementById('mobMenu').classList.contains('open')?'hidden':''}
+
+// SCROLL REVEAL
+const rObs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('active');rObs.unobserve(x.target)}})},{threshold:.12,rootMargin:'0px 0px -30px 0px'});
+document.querySelectorAll('.reveal,.reveal-left,.reveal-right,.reveal-scale').forEach(el=>rObs.observe(el));
+
+// TIMELINE
+const tlS=document.querySelectorAll('.tl-step');
+const tlO=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('active');const l=document.getElementById('tlLine'),m=document.getElementById('tlLineM');if(l)l.classList.add('active');if(m)m.classList.add('active')}})},{threshold:.25});
+tlS.forEach(s=>tlO.observe(s));
+
+// LOGO SHINE ONCE
+let lsDone=false;
+const lsObs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting&&!lsDone){lsDone=true;document.getElementById('logoWrap').classList.add('logo-shine-done');lsObs.unobserve(x.target)}})},{threshold:.5});
+lsObs.observe(document.getElementById('logoWrap'));
+
+// TESTIMONIALS
+let cT=0;const tT=4;const tTr=document.getElementById('testTrack');const tD=document.getElementById('testDots');
+for(let i=0;i<tT;i++){const d=document.createElement('button');d.className=`h-2 sm:h-2.5 rounded-full transition-all duration-300 ${i===0?'bg-[#1565C0] w-6 sm:w-8':'bg-slate-300 w-2 sm:w-2.5'}`;d.onclick=()=>goT(i);tD.appendChild(d)}
+function goT(i){cT=i;tTr.style.transform=`translateX(-${i*100}%)`;tD.querySelectorAll('button').forEach((d,j)=>{d.className=`h-2 sm:h-2.5 rounded-full transition-all duration-300 ${j===cT?'bg-[#1565C0] w-6 sm:w-8':'bg-slate-300 w-2 sm:w-2.5'}`})}
+function nextTest(){goT((cT+1)%tT)}
+function prevTest(){goT((cT-1+tT)%tT)}
+setInterval(nextTest,5000);
+
+// FAQ
+function togFaq(b){const it=b.closest('.faq-item'),a=it.querySelector('.faq-a'),o=it.classList.contains('open');document.querySelectorAll('.faq-item').forEach(f=>{f.classList.remove('open');f.querySelector('.faq-a').classList.remove('open')});if(!o){it.classList.add('open');a.classList.add('open')}}
+
+// ELIGIBILITY
+function eqNext1(){if(document.getElementById('eqLic').value)document.getElementById('eqS2').classList.remove('hidden')}
+function eqNext2(){if(document.getElementById('eqQual').value)document.getElementById('eqS3').classList.remove('hidden')}
+function eqCheck(){
+const l=document.getElementById('eqLic').value,q=document.getElementById('eqQual').value,p=document.getElementById('eqPre').value,r=document.getElementById('eqRes');
+let ok=true,m='';
+if(l==='manufacturing'&&q==='other'){ok=false;m='Manufacturing license requires at least a Science Graduate or Pharmacy qualification.'}
+else if(l==='export'&&!p){ok=false;m='For export license, you need proper premises with WHO-GMP compliant facilities.'}
+else{m='Congratulations! You appear to be eligible. Contact us for detailed assessment and free consultation.'}
+r.classList.remove('hidden');
+r.innerHTML=ok?`<div class="w-14 h-14 sm:w-16 sm:h-16 mx-auto rounded-full bg-[#2E7D32]/20 flex items-center justify-center mb-3 sm:mb-4"><svg class="w-7 h-7 sm:w-8 sm:h-8 text-[#66BB6A]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg></div><p class="text-[#66BB6A] font-semibold text-base sm:text-lg mb-1.5 sm:mb-2">You May Be Eligible!</p><p class="text-[#BBDEFB] text-xs sm:text-sm mb-3 sm:mb-4">${m}</p><a href="#leadForm" class="inline-flex items-center gap-1.5 sm:gap-2 bg-[#2E7D32] hover:bg-[#1B5E20] text-white px-4 sm:px-6 py-2.5 sm:py-3 rounded-full font-semibold text-xs sm:text-sm transition-colors">Get Free Consultation →</a>`
+:`<div class="w-14 h-14 sm:w-16 sm:h-16 mx-auto rounded-full bg-red-500/20 flex items-center justify-center mb-3 sm:mb-4"><svg class="w-7 h-7 sm:w-8 sm:h-8 text-red-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg></div><p class="text-red-300 font-semibold text-base sm:text-lg mb-1.5 sm:mb-2">Not Immediately Eligible</p><p class="text-[#BBDEFB] text-xs sm:text-sm mb-3 sm:mb-4">${m}</p><a href="https://wa.me/919600348517?text=Hi%2C%20I%20checked%20eligibility%20and%20need%20guidance" target="_blank" class="inline-flex items-center gap-1.5 sm:gap-2 text-white px-4 sm:px-6 py-2.5 sm:py-3 rounded-full font-semibold text-xs sm:text-sm transition-colors" style="background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18)">Talk to Expert →</a>`;
+lucide.createIcons();
+}
+
+// FORM
+function submitForm(e){
+e.preventDefault();let ok=true;
+const n=document.getElementById('fName'),p=document.getElementById('fPhone'),d=document.getElementById('fDist'),l=document.getElementById('fLic');
+document.querySelectorAll('[id^="err"]').forEach(el=>el.classList.add('hidden'));
+if(!n.value.trim()){document.getElementById('errN').classList.remove('hidden');ok=false}
+if(!p.value.match(/^[0-9]{10}$/)){document.getElementById('errP').classList.remove('hidden');ok=false}
+if(!d.value){document.getElementById('errD').classList.remove('hidden');ok=false}
+if(!l.value){document.getElementById('errL').classList.remove('hidden');ok=false}
+if(!ok)return;
+const b=document.getElementById('subBtn');b.innerHTML='<svg class="animate-spin w-4 h-4 sm:w-5 sm:h-5" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/></svg> Submitting...';b.disabled=true;
+setTimeout(()=>{
+document.getElementById('mainForm').classList.add('hidden');
+document.getElementById('formOk').classList.remove('hidden');
+const msg=encodeURIComponent(`Hi, I'm ${n.value} from ${d.value}. I need help with ${l.value}. Phone: ${p.value}. ${document.getElementById('fMsg').value?'Message: '+document.getElementById('fMsg').value:''}`);
+document.getElementById('waCont').href=`https://wa.me/919600348517?text=${msg}`;
+lucide.createIcons();
+},1500);
+}
+
+// SMOOTH SCROLL
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',function(e){const t=document.querySelector(this.getAttribute('href'));if(t){e.preventDefault();const o=70,y=t.getBoundingClientRect().top+window.pageYOffset-o;window.scrollTo({top:y,behavior:'smooth'})}})});
+
+setTimeout(()=>lucide.createIcons(),100);
+</script>
+</body>
+</html>
